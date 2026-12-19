@@ -1,0 +1,29 @@
+/* Force the PC-style side-by-side stage on Android landscape WebView. */
+body[data-layout-desktop="1"] .app {
+  width: min(1180px, 100%);
+  grid-template-columns: minmax(400px, 38%) minmax(0, 1fr);
+  gap: 18px;
+  margin-inline: auto;
+}
+
+body[data-layout-desktop="1"] .host-panel,
+body[data-layout-desktop="1"] .board-panel {
+  height: 100%;
+}
+
+body[data-layout-desktop="1"] .host-panel {
+  padding: 6px;
+}
+
+body[data-layout-desktop="1"] .board-panel {
+  padding: 0;
+}
+
+body[data-layout-desktop="1"] .board-shell {
+  width: 100%;
+}
+
+body[data-layout-desktop="1"] .board {
+  width: min(100%, 560px);
+  margin-inline: auto;
+}
