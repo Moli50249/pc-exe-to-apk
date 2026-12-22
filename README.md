@@ -2,7 +2,7 @@
 
 把 Windows PC 游戏或 EXE 改造成可安装的 Android APK 的 WorkBuddy Skill。
 
-这个仓库沉淀了一套从“识别程序类型 → 还原网页资源 → 生成 WebView 壳 → 构建并验证 APK”的完整流程。它最初来自把一款 Electron 游戏（紫瑄的败北象棋）移植到 Android 的实战过程，现在整理成可复用的技能包。
+这个仓库沉淀了一套从“识别程序类型 → 还原网页资源 → 生成 WebView 壳 → 构建并验证 APK”的完整流程。它最初来自把一款 Electron 游戏移植到 Android 的实战过程，现在整理成可复用的技能包。
 
 ## 它能做什么
 
